@@ -1,0 +1,202 @@
+[
+    {
+      "id": 1,
+      "title": "Арка",
+      "description": "Вишивка, що розроблялася для української волонтерки",
+      "size": "50*18",
+      "category": "Мілітарі",
+      "colors": 2,
+      "preview": "../images/arka.webp",
+      "full": "../images/arka-full.webp"
+    },
+    {
+          "id": 2,
+      "title": "Барвінок",
+      "description": "Вишивка на рукави для костюмів колективу бандуристок",
+      "size": "28*32",
+      "category": "Квіти",
+      "colors": 7,
+      "preview": "../images/barvinok.webp",
+      "full": "../images/barvinok-full.webp"
+    },
+    {
+          "id": 3,
+      "title": "Дерево життя",
+      "description": "Дерево життя, втілене хрестиком",
+      "size": "39*32",
+      "category": "Хрестик",
+      "colors": 1,
+      "preview": "../images/derevo-zitiya.webp",
+      "full": "../images/derevo-zitiya-full.webp"
+    },
+     {
+          "id": 4,
+      "title": "Подушка",
+      "description": "Класичний орнамент подушки хрестиком",
+      "size": "23*23",
+      "category": "Геометрія",
+      "colors": 6,
+      "preview": "../images/geometriya-podushka.webp",
+      "full": "../images/geometriya-podushka-full.webp"
+    },
+     {
+          "id": 5,
+      "title": "Саше",
+      "description": "Геометричний візерунок для саше",
+      "size": "69*11",
+      "category": "Геометрія",
+      "colors": 1,
+      "preview": "../images/geometriya-sashe.webp",
+      "full": "../images/geometriya-sashe-full.webp"
+    },
+      {
+          "id": 6,
+      "title": "Гном",
+      "description": "Гном",
+      "size": "12*20",
+      "category": "Для дітей",
+      "colors": 11,
+      "preview": "../images/gnom-dytyna.webp",
+      "full": "../images/gnom-dytyna-full.webp"
+    },
+     {
+          "id": 7,
+      "title": "Герб",
+      "description": "Герб мого улюбленого, рідного міста Харкова",
+      "size": "28*34",
+      "category": "Україна",
+      "colors": 7,
+      "preview": "../images/kharkiv.webp",
+      "full": "../images/kharkiv-full.webp"
+    },
+    {
+          "id": 8,
+      "title": "Букет маків",
+      "description": "Букет маків хрестиком",
+      "size": "14*25",
+      "category": "Квіти",
+      "colors": 9,
+      "preview": "../images/maky-buket.webp",
+      "full": "../images/maky-buket-full.webp"
+    },
+    {
+          "id": 9,
+      "title": "Маки",
+      "description": "Букет маків гладдю",
+      "size": "19*34",
+      "category": "Квіти",
+      "colors": 10,
+      "preview": "../images/maky-glad.webp",
+      "full": "../images/maky-glad-full.webp"
+    },
+    {
+      "id": 10,
+      "title": "Маки",
+      "description": "Маки на подол сукні або спідниці",
+      "size": "68*22",
+      "category": "Квіти",
+      "colors": 8,
+      "preview": "../images/maky-suknya.webp",
+      "full": "../images/maky-suknya-full.webp"
+    },
+    {
+      "id": 11,
+      "title": "Солов'їною, будь ласка",
+      "description": "Назви та брендування беруть на себе досить великий об'єм від загальної кількості замовлень",
+      "size": "8*2",
+      "category": "Брендування",
+      "colors": 1,
+      "preview": "../images/nazva-solovynou.webp",
+      "full": "../images/nazva-solovynou-full.webp"
+    },
+    {
+      "id": 12,
+      "title": "Він та вона",
+      "description": "Дуже гарно і щемливо, як на мій погляд",
+      "size": "15*14",
+      "category": "Хрестик",
+      "colors": 15,
+      "preview": "../images/para.webp",
+      "full": "../images/para-full.webp"
+    },
+    {
+      "id": 13,
+      "title": "Дуб",
+      "description": "Рушник з візерунком дуба і калини",
+      "size": "46*54",
+      "category": "Рушник",
+      "colors": 13,
+      "preview": "../images/rushnuk-dub.webp",
+      "full": "../images/rushnuk-dub-full.webp"
+    },
+    {
+      "id": 14,
+      "title": "Рушник з трояндами",
+      "description": "Відтворений автентичний український рушник",
+      "size": "40*40",
+      "category": "Рушник",
+      "colors": 2,
+      "preview": "../images/rushnuk-try-colory.webp",
+      "full": "../images/rushnuk-try-colory-full.webp"
+    },
+    {
+      "id": 15,
+      "title": "Газель в строю",
+      "description": "І ще довго будемо робити все нові і нові шеврони...",
+      "size": "6*8",
+      "category": "Мілітарі",
+      "colors": 6,
+      "preview": "../images/shevron-gazel.webp",
+      "full": "../images/shevron-gazel-full.webp"
+    },
+    {
+      "id": 16,
+      "title": "Совушка",
+      "description": "Веселі дитячі малюнки, перекладені мовою стібків, виглядають яскраво і привертають до себе увагу",
+      "size": "17*15",
+      "category": "Для дітей",
+      "colors": 10,
+      "preview": "../images/sova-dytyacha.webp",
+      "full": "../images/sova-dytyacha-full.webp"
+    },
+    {
+      "id": 17,
+      "title": "Троянди",
+      "description": "Троянди хрестиком",
+      "size": "13*30",
+      "category": "Квіти",
+      "colors": 6,
+      "preview": "../images/troyandy-hrest.webp",
+      "full": "../images/troyandy-hrest-full.webp"
+    },
+    {
+      "id": 18,
+      "title": "Геометрія",
+      "description": "Український геометричний візерунок хрестиком для рукава",
+      "size": "32*43",
+      "category": "Геометрія",
+      "colors": 3,
+      "preview": "../images/vyshyvanka-geometriya.webp",
+      "full": "../images/vyshyvanka-geometriya-full.webp"
+    },
+    {
+      "id": 19,
+      "title": "Вишиванка",
+      "description": "Для наочності зібрала у програмі всі схеми на вишиванку - перед, рукава, головина, манжети, низ",
+      "size": "",
+      "category": "Вишиванка",
+      "colors": 3,
+      "preview": "../images/vyshyvanka-komplekt.webp",
+      "full": "../images/vyshyvanka-komplekt-full.webp"
+    },
+    {
+      "id": 20,
+      "title": "Є-школа",
+      "description": "Діти, зазвичай, не дуже радіють школі",
+      "size": "11*11",
+      "category": "Брендування",
+      "colors": 3,
+      "preview": "../images/yedyna-shkola.webp",
+      "full": "../images/yedyna-shkola-full.webp"
+    }
+]
