@@ -1,7 +1,23 @@
 .item {
-    max-width: 300px;
+  max-width: 300px;
+   border-radius: 16px;
+  border: 1px solid #f0f0f0;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
 }
 
 .imgItem {
-    border-radius: 5px;
+  object-fit: cover
+}
+
+.title {
+  display: block;
+  margin: 10px;
+  text-align: center;
 }

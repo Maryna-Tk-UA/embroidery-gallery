@@ -1,0 +1,18 @@
+.categoryBar {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.categoryBtn {
+   min-width: 40px;
+   border: none;
+   border-radius: 5px;
+}
+
+.isActive {
+    background-color: red;
+}
