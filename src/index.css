@@ -34,3 +34,5 @@ button {
     cursor: pointer;
 }
 
+html { scrollbar-gutter: stable; }  
+body.no-scroll { overflow: hidden; }

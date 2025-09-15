@@ -3,10 +3,10 @@ export type Category = "Мілітарі" | "Квіти" | "Хрестик" | "�
 export interface Pattern {
     id: number;
     title: string;
-    description: string;
-    size: string;
+    description?: string;
+    size?: string;
     category: Category;
-    colors: number;
+    colors?: number;
     preview: string;
     full: string;
 }
